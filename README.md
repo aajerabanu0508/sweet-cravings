@@ -1,4 +1,4 @@
-# 🍰 Sweet Cravings Bakery
+# A Devops based framework for scalability and Availability 
 
 A fully decoupled bakery e-commerce platform built with microservices.
 
